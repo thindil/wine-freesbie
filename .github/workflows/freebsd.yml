@@ -17,7 +17,7 @@ on:
         required: true
         default: "11.14"
         type: string
-run-name: Build wine-${{ inputs.winetype }} ${{ inputs.wineversion }} for FreeBSD 15.1
+run-name: Build wine-${{ inputs.winetype }} ${{ inputs.wineversion }} for FreeBSD 15.2
 
 jobs:
   freebsd64:
@@ -39,6 +39,6 @@ jobs:
     - name: Release
       uses: softprops/action-gh-release@v3
       with:
-        name: '15.1'
-        tag_name: '15.1'
+        name: '15.2'
+        tag_name: '15.2'
         files: '*.pkg'

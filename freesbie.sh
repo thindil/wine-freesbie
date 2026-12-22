@@ -39,7 +39,7 @@ export IGNORE_OSVERSION=yes
 # release number of FreeBSD. For example, for 15.1 it will be 15.
 # freebsdVersion - The FreeBSD version for packages.
  abiVersion=15
- freebsdVersion=15.1
+ freebsdVersion=15.2
 
 # If the user not entered a command, show the list of available commands
 if [ $# -eq 0 ]; then
