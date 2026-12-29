@@ -3,9 +3,7 @@
 The main goal of the project is to make easier to test various Wine version on
 FreeBSD. At this moment it can be used in two ways:
 
-1. As a simple download page with prebuild versions of Wine. This way is
-   recommended for experienced users, as installation of a 32-bit version of
-   Wine can be a bit tricky.
+1. As a simple download page with prebuild versions of Wine.
 
 2. The tool to maintain various version of Wine installed in the same time in
    the system. It is the recommended way to use it.
@@ -17,7 +15,7 @@ available in the repository.
 
 All available precompiled Wine versions are on [Releases](https://github.com/thindil/wine-freesbie/releases)
 page. The releases are named in form [FreeBSD Version]. Thus,
-15.1 means packages for FreeBSD 15.1 with amd64 architecture. There are 3
+15.2 means packages for FreeBSD 15.2 with amd64 architecture. There are 3
 kinds of Wine packages available to use.
 
 1. *wine-devel* or *wine-proton*: they are vanilla packages build in the same
@@ -26,11 +24,12 @@ kinds of Wine packages available to use.
    build them on your own.
 2. *wine-staging*: this is *wine-devel* version with enabled *staging* patches.
    It may provide better or worse support for Windows programs than the vanilla
-   packages.
+   packages. Not available yet for FreeBSD 15 and above.
 3. *wine-patched*: *wine-staging* or *wine-proton* versions with added additional
-   patches not available for vanilla packages. The kind of patches are depends
-   on each package. Same as *wine-staging*, it may solve or cause some problems
-   with running Windows programs on FreeBSD.
+   patches not available for vanilla packages or with additional options
+   enabled. The kind of patches are depends on each package. Same as
+   *wine-staging*, it may solve or cause some problems with running Windows
+   programs on FreeBSD.
 
 ## Using the project as tool to maintain Wine
 
